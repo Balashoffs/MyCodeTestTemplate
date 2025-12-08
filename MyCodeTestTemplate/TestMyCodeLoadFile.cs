@@ -9,7 +9,7 @@ namespace MyCodeTestTemplate
     /// Класс тестирования MyCodeClass
     /// Реализует тесты для методов MyCodeClass
     /// Реализует IDisposable для очистки ресурсов после тестов
-    public class MyCodeClassTest : IDisposable
+    public class TestMyCodeLoadFile : IDisposable
     {
         /// <summary>
         /// Путь к тестовой модели Revit
@@ -23,7 +23,7 @@ namespace MyCodeTestTemplate
         /// <summary>
         /// Инициализация тестового класса
         /// </summary>
-        public MyCodeClassTest() {
+        public TestMyCodeLoadFile() {
             doc = xru.OpenDoc(testModel);
         }
 
